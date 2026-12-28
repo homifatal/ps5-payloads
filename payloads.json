@@ -1,0 +1,41 @@
+{
+  "name": "My Payloads",
+  "payloads": [
+    {
+      "name": "kstuff",
+      "filename": "kstuff_v0.1.7.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
+      "version": "v0.1.7",
+      "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da",
+      "last_update": "2026-12-28",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx"
+    },
+    {
+      "name": "ShadowMountPlus",
+      "filename": "shadowmountplus_v1.7beta11-14.23.2.elf",
+      "url": "https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf",
+      "version": "v1.7beta11-14.23.2",
+      "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
+      "last_update": "2026-12-25",
+      "source": "https://github.com/Fenix46/ShadowMountPlus-14.23"
+    },
+    {
+      "name": "ElNino Autoloader",
+      "filename": "elnino-autoloader_v1.0.7.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "version": "v1.0.7",
+      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
+      "last_update": "2026-12-27",
+      "source": "https://github.com/eymenhuda/elnino-autoloader"
+    },
+    {
+      "name": "nexHEN PS5",
+      "filename": "nexhen-ps5_v1.50.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "version": "v1.50",
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "last_update": "2026-12-25",
+      "source": "https://github.com/ItsJokerZz/nexHEN"
+    }
+  ]
+}
