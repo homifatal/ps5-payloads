@@ -1,6 +1,37 @@
 [
-  {"name": "kstuff", "repo": "Fenix46/kstuff-ng-14.xx", "asset": "^kstuff\\.elf$"},
-  {"name": "ShadowMountPlus", "repo": "Fenix46/ShadowMountPlus-14.23", "asset": "^shadowmountplus\\.elf$"},
-  {"name": "ElNino Autoloader", "repo": "eymenhuda/elnino-autoloader", "asset": "^eymenhuda-elninoautoloader\\.elf$"},
-  {"name": "nexHEN PS5", "repo": "ItsJokerZz/nexHEN", "asset": "^nexHEN-PS5\\.elf$"}
+  {
+    "name": "kstuff",
+    "repo": "Fenix46/kstuff-ng-14.xx",
+    "asset": "^kstuff\\.elf$",
+    "description": "PS5 14.00-14.42 no-TF continuation of kstuff-ng: FPKG, FSELF and rest-mode handling.",
+    "icon": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/.github/assets/icons.json"
+  },
+  {
+    "name": "ShadowMountPlus",
+    "repo": "Fenix46/ShadowMountPlus-14.23",
+    "asset": "^shadowmountplus\\.elf$",
+    "description": "Background auto-mounter for game dumps, with PS5 14.23 support.",
+    "icon": "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/main/smp_icon.png"
+  },
+  {
+    "name": "ElNino Autoloader",
+    "repo": "eymenhuda/elnino-autoloader",
+    "asset": "^eymenhuda-elninoautoloader\\.elf$",
+    "description": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42.",
+    "icon": "https://github.com/eymenhuda.png?size=128"
+  },
+  {
+    "name": "nexHEN PS5",
+    "repo": "ItsJokerZz/nexHEN",
+    "asset": "^nexHEN-PS5\\.elf$",
+    "description": "Homebrew enabler for PS5.",
+    "icon": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/release/source/bootstrapper/assets/images/icons/logo.png"
+  },
+  {
+    "name": "nanoDNS",
+    "repo": "drakmor/nanoDNS",
+    "asset": "^nanodns\\.elf$",
+    "description": "Local DNS proxy server for PS5.",
+    "icon": "https://github.com/drakmor.png?size=128"
+  }
 ]
