@@ -1,0 +1,6 @@
+[
+  {"name": "kstuff", "repo": "Fenix46/kstuff-ng-14.xx", "asset": "^kstuff\\.elf$"},
+  {"name": "ShadowMountPlus", "repo": "Fenix46/ShadowMountPlus-14.23", "asset": "^shadowmountplus\\.elf$"},
+  {"name": "ElNino Autoloader", "repo": "eymenhuda/elnino-autoloader", "asset": "^eymenhuda-elninoautoloader\\.elf$"},
+  {"name": "nexHEN PS5", "repo": "ItsJokerZz/nexHEN", "asset": "^nexHEN-PS5\\.elf$"}
+]
