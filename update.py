@@ -73,5 +73,5 @@ with open("icons.json", "w") as f:
     json.dump({"icons": icons}, f, indent=2)
     f.write("\n")
 with open("payloads.json", "w") as f:
-    json.dump({"name": "My Payloads", "icons_url": "icons.json", "payloads": payloads}, f, indent=2)
+    json.dump({"name": "ESSENTIALS", "icons_url": "icons.json", "payloads": payloads}, f, indent=2)
     f.write("\n")
