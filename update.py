@@ -58,8 +58,7 @@ for s in sources:
         "last_update": rel["published_at"][:10],
         "source": f"https://github.com/{s['repo']}",
         "author": s["repo"].split("/")[0],
-        "description": s.get("description", ""),
-        "details_url": f"https://raw.githubusercontent.com/{s['repo']}/HEAD/README.md",
+        "description": json.loads(get(f"https://api.github.com/repos/{s['repo']}"))["description"] or s.get("description", ""),        "details_url": f"https://raw.githubusercontent.com/{s['repo']}/HEAD/README.md",
     }
     if s.get("icon"):
         try:
