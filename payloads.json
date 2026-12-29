@@ -1,71 +1,44 @@
-{
-  "name": "ESSENTIALS",
-  "icons_url": "icons.json",
-  "payloads": [
-    {
-      "name": "kstuff",
-      "filename": "kstuff_v0.1.8.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
-      "version": "v0.1.8",
-      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
-      "last_update": "2026-12-29",
-      "source": "https://github.com/Fenix46/kstuff-ng-14.xx",
-      "author": "Fenix46",
-      "description": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)",
-      "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/HEAD/README.md",
-      "icon_key": "kstuff"
-    },
-    {
-      "name": "ShadowMountPlus",
-      "filename": "shadowmountplus_v1.7beta11-14.23.2.elf",
-      "url": "https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf",
-      "version": "v1.7beta11-14.23.2",
-      "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
-      "last_update": "2026-12-25",
-      "source": "https://github.com/Fenix46/ShadowMountPlus-14.23",
-      "author": "Fenix46",
-      "description": "Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support",
-      "details_url": "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/HEAD/README.md",
-      "icon_key": "shadowmountplus"
-    },
-    {
-      "name": "ElNino Autoloader",
-      "filename": "elnino-autoloader_v1.0.7.elf",
-      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
-      "version": "v1.0.7",
-      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
-      "last_update": "2026-12-27",
-      "source": "https://github.com/eymenhuda/elnino-autoloader",
-      "author": "eymenhuda",
-      "description": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
-      "details_url": "https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/HEAD/README.md",
-      "icon_key": "elnino-autoloader"
-    },
-    {
-      "name": "nexHEN PS5",
-      "filename": "nexhen-ps5_v1.50.elf",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
-      "version": "v1.50",
-      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
-      "last_update": "2026-12-25",
-      "source": "https://github.com/ItsJokerZz/nexHEN",
-      "author": "ItsJokerZz",
-      "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
-      "details_url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/HEAD/README.md",
-      "icon_key": "nexhen-ps5"
-    },
-    {
-      "name": "nanoDNS",
-      "filename": "nanodns_v0.4a.elf",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
-      "version": "v0.4a",
-      "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
-      "last_update": "2026-12-24",
-      "source": "https://github.com/drakmor/nanoDNS",
-      "author": "drakmor",
-      "description": "Playstation 4/5 DNS proxy server",
-      "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/HEAD/README.md",
-      "icon_key": "nanodns"
-    }
-  ]
-}
+[
+  {
+    "name": "kstuff",
+    "repo": "Fenix46/kstuff-ng-14.xx",
+    "asset": "^kstuff\\.elf$",
+    "description": "PS5 14.00-14.42 no-TF continuation of kstuff-ng: FPKG, FSELF and rest-mode handling.",
+    "icon": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/.github/assets/icons.json"
+  },
+  {
+    "name": "ShadowMountPlus",
+    "repo": "Fenix46/ShadowMountPlus-14.23",
+    "asset": "^shadowmountplus\\.elf$",
+    "description": "Background auto-mounter for game dumps, with PS5 14.23 support.",
+    "icon": "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/main/smp_icon.png"
+  },
+  {
+    "name": "ElNino Autoloader",
+    "repo": "eymenhuda/elnino-autoloader",
+    "asset": "^eymenhuda-elninoautoloader\\.elf$",
+    "description": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42.",
+    "icon": "https://github.com/eymenhuda.png?size=128"
+  },
+  {
+    "name": "nexHEN PS5",
+    "repo": "ItsJokerZz/nexHEN",
+    "asset": "^nexHEN-PS5\\.elf$",
+    "description": "Homebrew enabler for PS5.",
+    "icon": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/release/source/bootstrapper/assets/images/icons/logo.png"
+  },
+  {
+    "name": "nanoDNS",
+    "repo": "drakmor/nanoDNS",
+    "asset": "^nanodns\\.elf$",
+    "description": "Local DNS proxy server for PS5.",
+    "icon": "https://github.com/drakmor.png?size=128"
+  },
+  {
+    "name": "kstuff P2K",
+    "repo": "Pharaoh2k/kstuff-ng-p2k",
+    "asset": "^kstuff-ng-p2k-.*\\.elf$",
+    "description": "Pharaoh2k's build of kstuff-ng: FPKG and FSELF support.",
+    "icon": "https://github.com/Pharaoh2k.png?size=128"
+  }
+]
