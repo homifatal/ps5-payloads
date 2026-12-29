@@ -4,11 +4,11 @@
   "payloads": [
     {
       "name": "kstuff",
-      "filename": "kstuff_v0.1.7.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
-      "version": "v0.1.7",
-      "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da",
-      "last_update": "2026-12-28",
+      "filename": "kstuff_v0.1.8.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
+      "version": "v0.1.8",
+      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
+      "last_update": "2026-12-29",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx",
       "author": "Fenix46",
       "description": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)",
