@@ -7,6 +7,13 @@
     "icon": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/.github/assets/icons.json"
   },
   {
+    "name": "ShadowMountPlus",
+    "repo": "Fenix46/ShadowMountPlus-14.23",
+    "asset": "^shadowmountplus\\.elf$",
+    "description": "Background auto-mounter for game dumps, with PS5 14.23 support.",
+    "icon": "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/main/smp_icon.png"
+  },
+  {
     "name": "HyperMount",
     "repo": "ElNino-Devs/HyperMount-Release",
     "asset": "^hypermount\\.elf$",
