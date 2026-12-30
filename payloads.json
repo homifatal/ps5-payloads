@@ -16,6 +16,19 @@
       "icon_key": "kstuff"
     },
     {
+      "name": "ShadowMountPlus",
+      "filename": "shadowmountplus_v1.7beta11-14.23.2.elf",
+      "url": "https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf",
+      "version": "v1.7beta11-14.23.2",
+      "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
+      "last_update": "2026-12-25",
+      "source": "https://github.com/Fenix46/ShadowMountPlus-14.23",
+      "author": "Fenix46",
+      "description": "Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support",
+      "details_url": "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/HEAD/README.md",
+      "icon_key": "shadowmountplus"
+    },
+    {
       "name": "HyperMount",
       "filename": "hypermount_v0.1.0.elf",
       "url": "https://github.com/ElNino-Devs/HyperMount-Release/releases/download/v0.1.0/hypermount.elf",
